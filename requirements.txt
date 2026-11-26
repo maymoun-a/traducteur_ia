@@ -1,0 +1,8 @@
+gradio>=5.0
+ollama>=0.4
+pandas>=2.0
+datasets>=3.0
+sacrebleu>=2.4
+pytest>=8.0
+# transformers est optionnel pour le modèle de comparaison.
+# transformers>=4.45
