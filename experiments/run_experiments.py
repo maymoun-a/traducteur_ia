@@ -5,83 +5,110 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from sacrebleu.metrics import CHRF
 from src.dataset import load_parallel_csv
 from src.glossary import Glossary
 from src.translator import OllamaTranslator
 from src.evaluator import calculate_scores, glossary_compliance
 
 DIRECTIONS = ["fr_ar", "ar_fr", "fr_en", "en_fr", "ar_en", "en_ar"]
+LIMITS = {"general": 200, "technique": 50}   # mets 5 et 5 pour tester vite
+
+
+def get_corpus(corpus_name, direction):
+    if corpus_name == "general":
+        path = ROOT / "data/corpus" / f"{direction}.csv"
+        return load_parallel_csv(path).head(LIMITS["general"]) if path.exists() else None
+    # Étape 1 : corpus technique construit en mémoire
+    df = pd.read_csv(ROOT / "data/technical_sentences.csv", encoding="utf-8-sig")
+    cols = {"fr": df["source_fr"], "ar": df["reference_ar"], "en": df["reference_en"]}
+    src, tgt = direction.split("_")
+    out = pd.DataFrame({"source": cols[src], "reference": cols[tgt]})
+    return out.dropna().head(LIMITS["technique"]).reset_index(drop=True)
+
+
+def mean(values):
+    return round(sum(values) / len(values), 2) if values else ""
+
 
 def run():
     glossary = Glossary(ROOT / "data/glossary.csv")
     translator = OllamaTranslator()
-    all_results = []
+    summary, translations = [], []
 
-    for direction in DIRECTIONS:
-        path = ROOT / "data/corpus" / f"{direction}.csv"
-        if not path.exists():
-            print(f"Fichier absent, direction ignorée : {path}")
-            continue
-        source_lang, target_lang = direction.split("_")
-        df = load_parallel_csv(path).head(200)
-        if len(df) < 200:
-            print(f"Attention : {direction} contient seulement {len(df)} paires.")
+    for corpus_name in ["general", "technique"]:
+        for direction in DIRECTIONS:
+            df = get_corpus(corpus_name, direction)
+            if df is None:
+                print(f"Fichier absent : {direction}")
+                continue
+            src_lang, tgt_lang = direction.split("_")
 
-        references, baseline, guided = [], [], []
-        compliance_values = []
-        for i, row in df.iterrows():
-            source_text = row["source"]
-            reference = row["reference"]
-            terms = glossary.find_terms(source_text, source_lang, target_lang)
+            refs, base, guided = [], [], []
+            comp_base, comp_guided = [], []
+            for i, row in df.iterrows():
+                terms = glossary.find_terms(row["source"], src_lang, tgt_lang)
+                b = translator.translate(row["source"], src_lang, tgt_lang, terms=[])
+                g = translator.translate(row["source"], src_lang, tgt_lang, terms=terms)
+                refs.append(row["reference"]); base.append(b); guided.append(g)
 
-            baseline_text = translator.translate(
-                source_text, source_lang, target_lang, terms=[]
-            )
-            guided_text = translator.translate(
-                source_text, source_lang, target_lang, terms=terms
-            )
-            references.append(reference)
-            baseline.append(baseline_text)
-            guided.append(guided_text)
+                if terms:
+                    comp_base.append(glossary_compliance(terms, b, tgt_lang, glossary))
+                    comp_guided.append(glossary_compliance(terms, g, tgt_lang, glossary))
 
-            if terms:
-                compliance_values.append(
-                    glossary_compliance(terms, guided_text, target_lang, glossary)
-                )
+                for mode, hyp in (("sans_glossaire", b), ("avec_glossaire", g)):
+                    translations.append({
+                        "corpus": corpus_name, "direction": direction,
+                        "source": row["source"], "reference": row["reference"],
+                        "mode": mode, "hypothesis": hyp,
+                        "termes_detectes": len(terms)})
+                print(f"{corpus_name} {direction}: {i + 1}/{len(df)}")
 
-            all_results.append({
-                "direction": direction, "source": source_text,
-                "reference": reference, "mode": "sans_glossaire",
-                "hypothesis": baseline_text
-            })
-            all_results.append({
-                "direction": direction, "source": source_text,
-                "reference": reference, "mode": "avec_glossaire",
-                "hypothesis": guided_text
-            })
-            print(f"{direction}: phrase {i + 1}/{len(df)}")
+            n_terms = len(comp_base)
+            summary.append({"corpus": corpus_name, "direction": direction,
+                            "mode": "sans_glossaire", **calculate_scores(refs, base),
+                            "respect_glossaire": mean(comp_base),
+                            "phrases_avec_termes": n_terms})
+            summary.append({"corpus": corpus_name, "direction": direction,
+                            "mode": "avec_glossaire", **calculate_scores(refs, guided),
+                            "respect_glossaire": mean(comp_guided),
+                            "phrases_avec_termes": n_terms})
 
-        score_a = calculate_scores(references, baseline)
-        score_b = calculate_scores(references, guided)
-        all_results_summary = [
-            {"direction": direction, "mode": "sans_glossaire",
-             **score_a, "respect_glossaire": ""},
-            {"direction": direction, "mode": "avec_glossaire",
-             **score_b,
-             "respect_glossaire": (
-                 sum(compliance_values) / len(compliance_values)
-                 if compliance_values else ""
-             )}
-        ]
-        pd.DataFrame(all_results_summary).to_csv(
-            ROOT / "experiments/results.csv", mode="a",
-            header=not (ROOT / "experiments/results.csv").exists(),
-            index=False, encoding="utf-8-sig"
-        )
+    # Sauvegarde des résultats (les anciens fichiers sont écrasés)
+    res = pd.DataFrame(summary).round(2)
+    res.to_csv(ROOT / "experiments/results.csv", index=False, encoding="utf-8-sig")
+    trans = pd.DataFrame(translations)
+    trans.to_csv(ROOT / "experiments/translations.csv", index=False, encoding="utf-8-sig")
 
-    pd.DataFrame(all_results).to_csv(
-        ROOT / "experiments/translations.csv", index=False, encoding="utf-8-sig"
-    )
+    # Rapport Markdown
+    cols = list(res.columns)
+    lines = ["# Rapport d'évaluation", "",
+             "| " + " | ".join(cols) + " |",
+             "| " + " | ".join("---" for _ in cols) + " |"]
+    for _, r in res.iterrows():
+        lines.append("| " + " | ".join(str(r[c]) for c in cols) + " |")
+    lines += ["", "## Analyse", "", "(À compléter avec tes commentaires.)"]
+    (ROOT / "reports/evaluation_report.md").write_text("\n".join(lines), encoding="utf-8")
+
+    # Étape 3 : les 20 pires traductions vers l'arabe + explication du modèle
+    ar = trans[(trans["mode"] == "avec_glossaire") &
+               (trans["direction"].str.endswith("_ar"))].copy()
+    chrf = CHRF()
+    ar["score"] = [chrf.sentence_score(str(h), [str(r)]).score
+                   for h, r in zip(ar["hypothesis"], ar["reference"])]
+    rows = []
+    for _, r in ar.sort_values("score").head(20).iterrows():
+        s, t = r["direction"].split("_")
+        rows.append({
+            "source": r["source"], "reference": r["reference"],
+            "hypothesis": r["hypothesis"], "error_type": "",
+            "model_explanation": translator.explain_choices(
+                str(r["source"]), str(r["hypothesis"]), s, t),
+            "human_comment": "", "correction": ""})
+    pd.DataFrame(rows).to_csv(ROOT / "experiments/analysis.csv",
+                              index=False, encoding="utf-8-sig")
+    print("Terminé : results.csv, translations.csv, analysis.csv et le rapport sont créés.")
+
 
 if __name__ == "__main__":
     run()

@@ -1,3 +1,51 @@
-source_fr,reference_ar,reference_en
-L'intelligence artificielle analyse les données.,تحلل الذكاء الاصطناعي البيانات.,Artificial intelligence analyzes data.
+﻿source_fr,reference_ar,reference_en
+L'intelligence artificielle analyse les données.,يحلل الذكاء الاصطناعي البيانات.,Artificial intelligence analyzes data.
 L'apprentissage automatique utilise des données d'entraînement.,يستخدم التعلم الآلي بيانات التدريب.,Machine learning uses training data.
+Un réseau neuronal possède une couche cachée.,تحتوي شبكة عصبية على طبقة مخفية.,A neural network has a hidden layer.
+Les données d'entraînement doivent être de bonne qualité.,يجب أن تكون بيانات التدريب ذات جودة جيدة.,Training data must be of good quality.
+Cet algorithme est très rapide.,هذه الخوارزمية سريعة جدا.,This algorithm is very fast.
+L'apprentissage profond exige beaucoup de calcul.,يتطلب التعلم العميق قدرا كبيرا من الحوسبة.,Deep learning requires a lot of computation.
+Le traitement du langage naturel analyse des textes.,تحلل معالجة اللغة الطبيعية النصوص.,Natural language processing analyzes texts.
+La vision par ordinateur reconnaît les objets dans une image.,تتعرف الرؤية الحاسوبية على الأشياء في الصورة.,Computer vision recognizes objects in an image.
+Ce modèle donne de bons résultats.,يعطي هذا النموذج نتائج جيدة.,This model gives good results.
+Cet ensemble de données contient dix mille images.,تحتوي مجموعة البيانات هذه على عشرة آلاف صورة.,This dataset contains ten thousand images.
+Nous stockons les informations dans une base de données.,نخزّن المعلومات في قاعدة بيانات.,We store the information in a database.
+Les données de test servent à évaluer le modèle.,تُستخدم بيانات الاختبار لتقييم النموذج.,Test data is used to evaluate the model.
+Les données de validation aident à choisir le meilleur modèle.,تساعد بيانات التحقق على اختيار أفضل نموذج.,Validation data helps choose the best model.
+L'entraînement dure plusieurs heures.,يستغرق التدريب عدة ساعات.,Training takes several hours.
+La prédiction du modèle est correcte.,تنبؤ النموذج صحيح.,The model's prediction is correct.
+La classification des images est une tâche courante.,تصنيف الصور مهمة شائعة.,Image classification is a common task.
+La régression linéaire est une méthode simple.,الانحدار الخطي طريقة بسيطة.,Linear regression is a simple method.
+Le regroupement permet de former des groupes de clients.,يتيح التجميع تكوين مجموعات من العملاء.,Clustering makes it possible to form groups of customers.
+L'apprentissage supervisé utilise des exemples étiquetés.,يستخدم التعلم الخاضع للإشراف أمثلة موسومة.,Supervised learning uses labeled examples.
+L'apprentissage non supervisé cherche des structures cachées.,يبحث التعلم غير الخاضع للإشراف عن بنى خفية.,Unsupervised learning looks for hidden structures.
+L'apprentissage par renforcement repose sur des récompenses.,يعتمد التعلم المعزز على المكافآت.,Reinforcement learning relies on rewards.
+La fonction de perte mesure l'erreur du modèle.,تقيس دالة الخسارة خطأ النموذج.,The loss function measures the model's error.
+L'optimisation réduit l'erreur à chaque étape.,يقلل التحسين الخطأ في كل خطوة.,Optimization reduces the error at each step.
+Le gradient indique la direction de la descente.,يشير التدرج إلى اتجاه النزول.,The gradient indicates the direction of descent.
+La rétropropagation corrige le poids de chaque connexion.,يصحح الانتشار العكسي وزن كل اتصال.,Backpropagation corrects the weight of each connection.
+Le paramètre principal est le taux d'apprentissage.,المعلمة الرئيسية هي معدل التعلم.,The main parameter is the learning rate.
+Un hyperparamètre se fixe avant l'entraînement.,تُحدَّد المعلمة الفائقة قبل التدريب.,A hyperparameter is set before training.
+Le biais du modèle peut fausser les résultats.,قد يشوّه انحياز النموذج النتائج.,The model's bias can distort the results.
+Chaque couche transforme les données.,تحوّل كل طبقة البيانات.,Each layer transforms the data.
+Une couche cachée extrait des motifs complexes.,تستخرج طبقة مخفية أنماطا معقدة.,A hidden layer extracts complex patterns.
+Le neurone artificiel imite un neurone biologique.,يحاكي العصبون الاصطناعي العصبون البيولوجي.,The artificial neuron imitates a biological neuron.
+La fonction d'activation introduit de la non-linéarité.,تُدخل دالة التنشيط اللاخطية.,The activation function introduces non-linearity.
+Le surapprentissage se produit quand le modèle mémorise les exemples.,يحدث فرط التكيّف عندما يحفظ النموذج الأمثلة.,Overfitting occurs when the model memorizes the examples.
+Le sous-apprentissage indique un modèle trop simple.,يدل نقص التكيّف على نموذج بسيط جدا.,Underfitting indicates a model that is too simple.
+La précision atteint quatre-vingt-dix pour cent.,تبلغ الدقة تسعين في المئة.,Precision reaches ninety percent.
+Le rappel mesure les cas positifs retrouvés.,يقيس الاسترجاع الحالات الإيجابية المسترجعة.,Recall measures the positive cases found.
+Le score F1 combine la précision et le rappel.,يجمع مقياس F1 بين الدقة والاسترجاع.,The F1 score combines precision and recall.
+La matrice de confusion résume les erreurs de classification.,تلخص مصفوفة الالتباس أخطاء التصنيف.,The confusion matrix summarizes classification errors.
+L'extraction de caractéristiques précède l'entraînement.,يسبق استخراج السمات التدريب.,Feature extraction comes before training.
+L'ingénierie des caractéristiques améliore les performances.,تحسّن هندسة السمات الأداء.,Feature engineering improves performance.
+La réduction de dimension simplifie les données.,يبسّط تقليل الأبعاد البيانات.,Dimensionality reduction simplifies the data.
+La tokenisation est la première étape du traitement.,تجزئة النص إلى وحدات هي الخطوة الأولى في المعالجة.,Tokenization is the first step of processing.
+Chaque jeton représente un mot ou une partie de mot.,يمثل كل رمز نصي كلمة أو جزءا من كلمة.,Each token represents a word or part of a word.
+Le plongement vectoriel représente un mot par des nombres.,يمثل التمثيل المتجهي الكلمة بأرقام.,An embedding represents a word with numbers.
+Un grand modèle de langage répond à des questions.,يجيب نموذج لغوي كبير عن الأسئلة.,A large language model answers questions.
+Une bonne invite améliore la réponse du modèle.,يحسّن موجّه جيد استجابة النموذج.,A good prompt improves the model's response.
+La génération de texte produit des phrases fluides.,ينتج توليد النصوص جملا سلسة.,Text generation produces fluent sentences.
+La traduction automatique relie plusieurs langues.,تربط الترجمة الآلية بين عدة لغات.,Machine translation connects several languages.
+L'évaluation du modèle utilise BLEU et chrF.,يستخدم تقييم النموذج مقياسي BLEU وchrF.,Model evaluation uses BLEU and chrF.
+L'intelligence artificielle et l'apprentissage profond ont besoin de données d'entraînement.,يحتاج الذكاء الاصطناعي والتعلم العميق إلى بيانات التدريب.,Artificial intelligence and deep learning need training data.
