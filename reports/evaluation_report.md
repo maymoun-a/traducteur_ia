@@ -27,6 +27,3 @@
 | technique | en_ar | sans_glossaire | 20.8 | 52.97 | 48.0 | 50 |
 | technique | en_ar | avec_glossaire | 31.07 | 68.41 | 89.0 | 50 |
 
-## Analyse
-
-(À compléter avec tes commentaires.)
