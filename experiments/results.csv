@@ -1,6 +1,6 @@
 ﻿corpus,direction,mode,BLEU,chrF,respect_glossaire,phrases_avec_termes
-general,fr_ar,sans_glossaire,14.43,42.66,0.0,1
-general,fr_ar,avec_glossaire,13.76,42.65,0.0,1
+general,fr_ar,sans_glossaire,14.54,43.46,0.0,1
+general,fr_ar,avec_glossaire,13.24,42.16,0.0,1
 general,ar_fr,sans_glossaire,36.43,58.06,,0
 general,ar_fr,avec_glossaire,36.94,58.48,,0
 general,fr_en,sans_glossaire,49.77,67.41,,0
@@ -11,8 +11,8 @@ general,ar_en,sans_glossaire,51.13,65.62,0.0,1
 general,ar_en,avec_glossaire,51.3,65.95,0.0,1
 general,en_ar,sans_glossaire,18.33,46.39,,0
 general,en_ar,avec_glossaire,18.69,46.53,,0
-technique,fr_ar,sans_glossaire,19.71,53.33,49.0,50
-technique,fr_ar,avec_glossaire,26.22,67.84,88.0,50
+technique,fr_ar,sans_glossaire,21.25,55.63,49.0,50
+technique,fr_ar,avec_glossaire,26.38,68.59,89.0,50
 technique,ar_fr,sans_glossaire,42.93,69.63,61.35,47
 technique,ar_fr,avec_glossaire,55.71,82.35,99.29,47
 technique,fr_en,sans_glossaire,77.0,89.09,92.0,50

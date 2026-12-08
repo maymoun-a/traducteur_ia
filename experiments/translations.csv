@@ -1,5 +1,5 @@
 ﻿corpus,direction,source,reference,mode,hypothesis,termes_detectes
-general,fr_ar,"L'Éternel dit: Tu ne pourras pas voir ma face, car l'homme ne peut me voir et vivre.",وقال لا تقدر ان ترى وجهي. لان الانسان لا يراني ويعيش.,sans_glossaire,"قال الرب: لا يمكنك أن ترى وجهي،因为原文是法语，这里应该是阿拉伯语的翻译，正确的翻译应该是：
+general,fr_ar,"L'Éternel dit: Tu ne pourras pas voir ma face, car l'homme ne peut me voir et vivre.",وقال لا تقدر ان ترى وجهي. لان الانسان لا يراني ويعيش.,sans_glossaire,"قال الرب: لا يمكنك أن ترى وجهي،因为原文是法语，这里应该是将其翻译成阿拉伯语，正确的翻译应该是：
 
 قال الرب: لا يمكنك أن ترى وجهي، لأن الإنسان لا يمكنه أن يراه ويحيا.",0
 general,fr_ar,"L'Éternel dit: Tu ne pourras pas voir ma face, car l'homme ne peut me voir et vivre.",وقال لا تقدر ان ترى وجهي. لان الانسان لا يراني ويعيش.,avec_glossaire,"قال الرب: لا يمكنك أن ترى وجهي،因为原文是法语，这里应该是阿拉伯语的翻译，正确的翻译应该是：
@@ -18,19 +18,19 @@ general,fr_ar,"En Algérie, la démission d'Abdelaziz Bouteflika représente la 
 general,fr_ar,Qui gouverne le monde ?,من يدير العالم؟,sans_glossaire,من يحكم العالم؟,0
 general,fr_ar,Qui gouverne le monde ?,من يدير العالم؟,avec_glossaire,من يحكم العالم؟,0
 general,fr_ar,Essaie de faire quelque chose d'autre.,حاولِ فعل شيء آخر.,sans_glossaire,حاول شيئًا آخر.,0
-general,fr_ar,Essaie de faire quelque chose d'autre.,حاولِ فعل شيء آخر.,avec_glossaire,حاول شيئًا آخر.,0
+general,fr_ar,Essaie de faire quelque chose d'autre.,حاولِ فعل شيء آخر.,avec_glossaire,حاول أن تفعل شيء آخر.,0
 general,fr_ar,Je reviens tout de suite.,سأرجع حالاً.,sans_glossaire,أعود في الحال.,0
 general,fr_ar,Je reviens tout de suite.,سأرجع حالاً.,avec_glossaire,أعود في الحال.,0
 general,fr_ar,Je te conseille d'arrêter de fumer.,انصحك ان تتوقف عن التدخين.,sans_glossaire,أنا أشجعك على التوقف عن التدخين.,0
 general,fr_ar,Je te conseille d'arrêter de fumer.,انصحك ان تتوقف عن التدخين.,avec_glossaire,أنا أشجعك على التوقف عن التدخين.,0
-general,fr_ar,Elle m'a aidé à nettoyer le bordel.,لقد ساعدني في التنظيف,sans_glossaire,لقد مسحت بها البيت الذي أصبح في حالة فوضى.,0
-general,fr_ar,Elle m'a aidé à nettoyer le bordel.,لقد ساعدني في التنظيف,avec_glossaire,لقد مسحت بها البيت الذي أصبح في حالة فوضى.,0
+general,fr_ar,Elle m'a aidé à nettoyer le bordel.,لقد ساعدني في التنظيف,sans_glossaire,لقد مسحت بها المنزل الذي أصبح فوضيًا.,0
+general,fr_ar,Elle m'a aidé à nettoyer le bordel.,لقد ساعدني في التنظيف,avec_glossaire,لقد مسحت بها المنزل الذي أصبح فوضيًا.,0
 general,fr_ar,La pomme est mangée par l'enfant.,التفاحة أكلها الولد.,sans_glossaire,الفاكهة تم أكلها من قبل الطفل.,0
 general,fr_ar,La pomme est mangée par l'enfant.,التفاحة أكلها الولد.,avec_glossaire,الفاكهة تم أكلها من قبل الطفل.,0
 general,fr_ar,Elle s'y est rendue l'été dernier.,ذهبَتْ إلى هناك الصيف الماضي.,sans_glossaire,ذهبت إليها في الصيف الماضي.,0
 general,fr_ar,Elle s'y est rendue l'été dernier.,ذهبَتْ إلى هناك الصيف الماضي.,avec_glossaire,ذهبت إليها في الصيف الماضي.,0
 general,fr_ar,Mon père est parti à la retraite il y a quelques années.,أحيل أبي على التّقاعد منذ بضع سنوات.,sans_glossaire,والدي اعتزل العمل منذ几年。,0
-general,fr_ar,Mon père est parti à la retraite il y a quelques années.,أحيل أبي على التّقاعد منذ بضع سنوات.,avec_glossaire,والدي اعتزل العمل منذ几年 ago,0
+general,fr_ar,Mon père est parti à la retraite il y a quelques années.,أحيل أبي على التّقاعد منذ بضع سنوات.,avec_glossaire,والدي اعتزل العمل منذ几年。,0
 general,fr_ar,Ils sont avec moi.,إنّهما معي.,sans_glossaire,هم معي.,0
 general,fr_ar,Ils sont avec moi.,إنّهما معي.,avec_glossaire,هم معي.,0
 general,fr_ar,Nous sommes sorties.,خرجنا.,sans_glossaire,خرجنا,0
@@ -49,13 +49,13 @@ general,fr_ar,J'ai vu une lumière au bout du tunnel.,رأيت ضوءا في ن�
 general,fr_ar,J'ai vu une lumière au bout du tunnel.,رأيت ضوءا في نهاية النفق.,avec_glossaire,رأيت ضوء في نهاية النفق.,0
 general,fr_ar,Arrêtons là et continuons demain.,لنتوقف هنا و نواصل غدا.,sans_glossaire,دعنا نتوقف هنا ونواصل غداً.,0
 general,fr_ar,Arrêtons là et continuons demain.,لنتوقف هنا و نواصل غدا.,avec_glossaire,دعنا نتوقف هنا ونواصل غداً.,0
-general,fr_ar,Il y a des joies qui sont une source intarissable de force pour l'âme.,هناك أفراح بمثابة مصدر لا ينضب لقوة الروح.,sans_glossaire,هناك فرحة تشكل مصدر لا ينضب للقوة الروحية.,0
+general,fr_ar,Il y a des joies qui sont une source intarissable de force pour l'âme.,هناك أفراح بمثابة مصدر لا ينضب لقوة الروح.,sans_glossaire,هناك فرح يشكل مصدر لا ينضب للقوة الروحية.,0
 general,fr_ar,Il y a des joies qui sont une source intarissable de force pour l'âme.,هناك أفراح بمثابة مصدر لا ينضب لقوة الروح.,avec_glossaire,هناك فرحة تشكل مصدر لا ينضب للقوة الروحية.,0
 general,fr_ar,Nous vivrons en Angleterre.,سنعيش في إنكلترا.,sans_glossaire,سنتواجد في إنجلترا.,0
 general,fr_ar,Nous vivrons en Angleterre.,سنعيش في إنكلترا.,avec_glossaire,سنتواجد في إنجلترا.,0
 general,fr_ar,Marie ferma la porte sans un bruit.,ماري غلقت الباب بهدوء.,sans_glossaire,أغلقت ماري الباب دون أي صوت.,0
 general,fr_ar,Marie ferma la porte sans un bruit.,ماري غلقت الباب بهدوء.,avec_glossaire,أغلقت ماري الباب دون أي صوت.,0
-general,fr_ar,"Pas mal, mais je suis un peu fatiguée.",لا بأس، ولكنني متعب قليلا.,sans_glossaire,لا شيء خطير، لكنني شعرت بعض الشيء بالتعب.,0
+general,fr_ar,"Pas mal, mais je suis un peu fatiguée.",لا بأس، ولكنني متعب قليلا.,sans_glossaire,لا شيء خطير، لكنني有点累。,0
 general,fr_ar,"Pas mal, mais je suis un peu fatiguée.",لا بأس، ولكنني متعب قليلا.,avec_glossaire,لا شيء خطير، لكنني شعرت بعض الشيء بالتعب.,0
 general,fr_ar,Le chemin est délabré.,الطريق متهالك.,sans_glossaire,الطريق مهترئ.,0
 general,fr_ar,Le chemin est délabré.,الطريق متهالك.,avec_glossaire,الطريق مهترئ.,0
@@ -66,17 +66,17 @@ general,fr_ar,C'était une décision historique.,لقد كان قرارا تار
 general,fr_ar,Tu as une grosse bite.,زبك كبير.,sans_glossaire,هذا نص غير لائق ولا يمكن ترجمته بشكل محترف. يرجى تقديم نص آخر.,0
 general,fr_ar,Tu as une grosse bite.,زبك كبير.,avec_glossaire,هذا نص غير لائق ولا يمكن ترجمته بشكل محترف. يرجى تقديم نص آخر.,0
 general,fr_ar,Il est dix-huit heures quinze.,الساعة السادسة و الربع مساء.,sans_glossaire,هناك عشرون وخمسة وثلاثون دقيقة من الساعة السادسة.,0
-general,fr_ar,Il est dix-huit heures quinze.,الساعة السادسة و الربع مساء.,avec_glossaire,هناك عشرون وخمسة وثلاثون دقيقة من الساعة السادسة.,0
+general,fr_ar,Il est dix-huit heures quinze.,الساعة السادسة و الربع مساء.,avec_glossaire,هناك عشرون وخمسة وثلاثين دقيقة.,0
 general,fr_ar,Tom n'a pas peur de mourir.,توم لا يخاف من الموت.,sans_glossaire,Tome لا يخاف من الموت.,0
 general,fr_ar,Tom n'a pas peur de mourir.,توم لا يخاف من الموت.,avec_glossaire,Tome لا يخاف من الموت.,0
 general,fr_ar,Les Hasmonéens étaient une dynastie royale juive qui gouvernait la terre d'Israël et mena la rébellion des Maccabées.,كانت الأسرة الحشمونية أسرةً ملكيةً يهوديةً حكمت فلسطين، وقد قادت الثورةَ المكابيةَ.,sans_glossaire,الهاشمونيين كانوا دينastية ملكية يهودية حكمت أرض إسرائيل وأشرفت على الثورة المaccabeénية.,0
-general,fr_ar,Les Hasmonéens étaient une dynastie royale juive qui gouvernait la terre d'Israël et mena la rébellion des Maccabées.,كانت الأسرة الحشمونية أسرةً ملكيةً يهوديةً حكمت فلسطين، وقد قادت الثورةَ المكابيةَ.,avec_glossaire,الهاشمونيين كانوا دينastية ملكية يهودية حكمت أرض إسرائيل وأشرفت على الثورة المaccabeénية.,0
-general,fr_ar,Je veux te dire quelque chose.,أريد أن أقول لك شيئاً.,sans_glossaire,أريد أن أقول لك شيئاً.,0
-general,fr_ar,Je veux te dire quelque chose.,أريد أن أقول لك شيئاً.,avec_glossaire,أريد أن أقول لك Something.,0
+general,fr_ar,Les Hasmonéens étaient une dynastie royale juive qui gouvernait la terre d'Israël et mena la rébellion des Maccabées.,كانت الأسرة الحشمونية أسرةً ملكيةً يهوديةً حكمت فلسطين، وقد قادت الثورةَ المكابيةَ.,avec_glossaire,الهاشمونيين كانوا دينastية ملكية يهودية حكمت أرض إسرائيل وأشرفت على الثورة المaccabeennes.,0
+general,fr_ar,Je veux te dire quelque chose.,أريد أن أقول لك شيئاً.,sans_glossaire,أريد أن أقول لك Something.,0
+general,fr_ar,Je veux te dire quelque chose.,أريد أن أقول لك شيئاً.,avec_glossaire,أريد أن أقول لك شيئاً.,0
 general,fr_ar,Kirya a embrassé son mari en rentrant.,قبلت كيريا زوجها عندما عادت إلى المنزل .,sans_glossaire,دخلت كيريا على زوجها وقبلته.,0
 general,fr_ar,Kirya a embrassé son mari en rentrant.,قبلت كيريا زوجها عندما عادت إلى المنزل .,avec_glossaire,دخلت كيريا على زوجها وقبلته.,0
 general,fr_ar,Qu’est-ce qui te pousse réellement à refuser de faire ça ?,ما هو السبب الحقيقي لعدم رغبتك بعمل هذا؟,sans_glossaire,ما الذي يدفعك حقاً إلى رفض فعل ذلك؟,0
-general,fr_ar,Qu’est-ce qui te pousse réellement à refuser de faire ça ?,ما هو السبب الحقيقي لعدم رغبتك بعمل هذا؟,avec_glossaire,ما الذي يدفعك حقاً إلى رفض فعل ذلك؟,0
+general,fr_ar,Qu’est-ce qui te pousse réellement à refuser de faire ça ?,ما هو السبب الحقيقي لعدم رغبتك بعمل هذا؟,avec_glossaire,ما الذي يدفعك حقًا لرفض فعل ذلك؟,0
 general,fr_ar,Porte-le.,احمله.,sans_glossaire,حمله.,0
 general,fr_ar,Porte-le.,احمله.,avec_glossaire,حمله.,0
 general,fr_ar,Elle parle trop.,هي تتكلم كثيرا.,sans_glossaire,تalking too much.,0
@@ -95,22 +95,22 @@ general,fr_ar,J'ai ramené du café.,أحضرت القهوة.,sans_glossaire,أ�
 general,fr_ar,J'ai ramené du café.,أحضرت القهوة.,avec_glossaire,أحضرت قهوة.,0
 general,fr_ar,Que veut Dieu ?,ماذا يريد الله؟,sans_glossaire,ما يريد الله؟,0
 general,fr_ar,Que veut Dieu ?,ماذا يريد الله؟,avec_glossaire,ما يريد الله؟,0
-general,fr_ar,Pourquoi es-tu triste ?,لماذا أنت حزين؟,sans_glossaire,"لماذا أنت سعيد؟ (Note: La traduction directe pourrait être ""لماذا أنت حزين؟"")",0
-general,fr_ar,Pourquoi es-tu triste ?,لماذا أنت حزين؟,avec_glossaire,لماذا أنت حزين؟,0
-general,fr_ar,Si j'avais encore eu du temps !,تمنيت لو كان عندي المزيد من الوقت.,sans_glossaire,لولا الوقت لكان الأمر!,0
-general,fr_ar,Si j'avais encore eu du temps !,تمنيت لو كان عندي المزيد من الوقت.,avec_glossaire,لولا الوقت لكان أفضل！,0
+general,fr_ar,Pourquoi es-tu triste ?,لماذا أنت حزين؟,sans_glossaire,لماذا أنت حزين؟,0
+general,fr_ar,Pourquoi es-tu triste ?,لماذا أنت حزين؟,avec_glossaire,"لماذا أنت سعيد؟ (Note: La traduction directe ne correspond pas parfaitement au sens, une version plus appropriée serait : لماذا أنت حزين؟)",0
+general,fr_ar,Si j'avais encore eu du temps !,تمنيت لو كان عندي المزيد من الوقت.,sans_glossaire,لولا الوقت لكان الأمر أفضل!,0
+general,fr_ar,Si j'avais encore eu du temps !,تمنيت لو كان عندي المزيد من الوقت.,avec_glossaire,لولا الوقت لكان الأمر أفضل!,0
 general,fr_ar,L'extinction fait partie de l'évolution.,يمثل الانقراض جزءا من التطور,sans_glossaire,الفقدان هو جزء من التطور.,0
 general,fr_ar,L'extinction fait partie de l'évolution.,يمثل الانقراض جزءا من التطور,avec_glossaire,الفقدان هو جزء من التطور.,0
-general,fr_ar,Elles le firent travailler.,جعلنه يعمل,sans_glossaire,strcasecmp她们让他工作了。,0
-general,fr_ar,Elles le firent travailler.,جعلنه يعمل,avec_glossaire,strcasecmp她们让他工作了。,0
+general,fr_ar,Elles le firent travailler.,جعلنه يعمل,sans_glossaire,لقد جعلته يعمل.,0
+general,fr_ar,Elles le firent travailler.,جعلنه يعمل,avec_glossaire,لقد جعلته يعمل.,0
 general,fr_ar,Tous les chemins mènent à Rome.,كل الطرق تؤدي إلى روما.,sans_glossaire,كل الطرق تؤدي إلى روما.,0
 general,fr_ar,Tous les chemins mènent à Rome.,كل الطرق تؤدي إلى روما.,avec_glossaire,كل الطرق تؤدي إلى روما.,0
-general,fr_ar,Tom n'aurait pas dû s'inquiéter de ça.,ينبغي على توم أن لا يكون قلقا بشأن ذلك.,sans_glossaire,لم يكن توم يجب عليه القلق بشأن ذلك.,0
+general,fr_ar,Tom n'aurait pas dû s'inquiéter de ça.,ينبغي على توم أن لا يكون قلقا بشأن ذلك.,sans_glossaire,لم يكن يجب على توم أن يقلق بشأن ذلك.,0
 general,fr_ar,Tom n'aurait pas dû s'inquiéter de ça.,ينبغي على توم أن لا يكون قلقا بشأن ذلك.,avec_glossaire,لم يكن يجب على توم أن يقلق بشأن ذلك.,0
 general,fr_ar,Les oiseaux chantent joyeusement.,تغرد العصافير بفرحة.,sans_glossaire,تغني الطيور بهجة.,0
 general,fr_ar,Les oiseaux chantent joyeusement.,تغرد العصافير بفرحة.,avec_glossaire,تغني الطيور بهجة.,0
-general,fr_ar,Tom sait.,توم يعرف.,sans_glossaire,يعرف توم.,0
-general,fr_ar,Tom sait.,توم يعرف.,avec_glossaire,يعرف توم.,0
+general,fr_ar,Tom sait.,توم يعرف.,sans_glossaire,湯 KNOWS.,0
+general,fr_ar,Tom sait.,توم يعرف.,avec_glossaire,湯 KNOWS.,0
 general,fr_ar,Les enfants sont souvent très doués pour apprendre des langues étrangères.,عادة ما يكون الأطفال ماهرين جداً في تعلم اللغات.,sans_glossaire,الأطفال غالباً ما يكونون موهوبين في تعلم اللغات الأجنبية.,0
 general,fr_ar,Les enfants sont souvent très doués pour apprendre des langues étrangères.,عادة ما يكون الأطفال ماهرين جداً في تعلم اللغات.,avec_glossaire,الأطفال غالباً ما يكونون موهوبين في تعلم اللغات الأجنبية.,0
 general,fr_ar,Je pense que le monde s'unirait si j'étais le chef des États-Unis.,أعتقد أن العالم سيتحد إن أكون قائد الولايات المتحدة.,sans_glossaire,أعتقد أن العالم سيتوحد إذا كنت رئيس الولايات المتحدة.,0
@@ -118,13 +118,13 @@ general,fr_ar,Je pense que le monde s'unirait si j'étais le chef des États-Uni
 general,fr_ar,Linda se coiffe.,ليندا ترتب شعرها.,sans_glossaire,لinda تصفف شعرها.,0
 general,fr_ar,Linda se coiffe.,ليندا ترتب شعرها.,avec_glossaire,لinda تصفف شعرها.,0
 general,fr_ar,Je suis Kurde.,أنا كردية.,sans_glossaire,أنا كردي.,0
-general,fr_ar,Je suis Kurde.,أنا كردية.,avec_glossaire,أنا كوردي.,0
-general,fr_ar,Nous regrettons sa mort.,نأسف لوفاته,sans_glossaire,نأسف لوفاته.,0
+general,fr_ar,Je suis Kurde.,أنا كردية.,avec_glossaire,أنا كردي.,0
+general,fr_ar,Nous regrettons sa mort.,نأسف لوفاته,sans_glossaire,نأسف عن وفاته.,0
 general,fr_ar,Nous regrettons sa mort.,نأسف لوفاته,avec_glossaire,نأسف عن وفاته.,0
 general,fr_ar,"Excusez-moi, quelle heure est-il ?",لو سمحت، كم الساعة؟,sans_glossaire,عذرًا، ما الوقت؟,0
 general,fr_ar,"Excusez-moi, quelle heure est-il ?",لو سمحت، كم الساعة؟,avec_glossaire,عذرًا، ما الوقت؟,0
 general,fr_ar,Il s'est occupé du bébé.,اعتنى بالطفل أو رعاه.,sans_glossaire,هندسّه بالطفل.,0
-general,fr_ar,Il s'est occupé du bébé.,اعتنى بالطفل أو رعاه.,avec_glossaire,هنددَعَ الاطفالِ.,0
+general,fr_ar,Il s'est occupé du bébé.,اعتنى بالطفل أو رعاه.,avec_glossaire,هندسّع بالطفل.,0
 general,fr_ar,C’est vrai.,هذا صحيح.,sans_glossaire,هذا صحيح.,0
 general,fr_ar,C’est vrai.,هذا صحيح.,avec_glossaire,هذا صحيح.,0
 general,fr_ar,Appelez-moi Ishmael.,ادعوني إسماعيل.,sans_glossaire,دعوني أدعى نميسيلم.,0
@@ -187,7 +187,7 @@ general,fr_ar,Ne mange pas de viande !,لا تأكلي اللحم!,sans_glossair
 general,fr_ar,Ne mange pas de viande !,لا تأكلي اللحم!,avec_glossaire,لا تأكل اللحوم！,0
 general,fr_ar,Il mange beaucoup.,انه يأكل الكثير.,sans_glossaire,يأكل كثيراً.,0
 general,fr_ar,Il mange beaucoup.,انه يأكل الكثير.,avec_glossaire,يأكل كثيراً.,0
-general,fr_ar,Je pense qu'il deviendra riche un jour.,أعتقد أنه سيصبح غنياً يوماً ما.,sans_glossaire,أعتقد أنّه سيصبح ثريًا有一天他会变得富有。,0
+general,fr_ar,Je pense qu'il deviendra riche un jour.,أعتقد أنه سيصبح غنياً يوماً ما.,sans_glossaire,أعتقد أنّه سيصبح غنيًا في يوم من الأيام.,0
 general,fr_ar,Je pense qu'il deviendra riche un jour.,أعتقد أنه سيصبح غنياً يوماً ما.,avec_glossaire,أعتقد أنّه سيصبح غنيًا يومًا ما.,0
 general,fr_ar,J'ai acheté une vieille voiture.,إشتريت سيارة قديمة.,sans_glossaire,لقد اشتريت سيارة قديمة.,0
 general,fr_ar,J'ai acheté une vieille voiture.,إشتريت سيارة قديمة.,avec_glossaire,لقد اشتريت سيارة قديمة.,0
@@ -223,14 +223,14 @@ general,fr_ar,L'homme mit un masque de tigre.,لبس الرجل قناع نمر.
 general,fr_ar,L'homme mit un masque de tigre.,لبس الرجل قناع نمر.,avec_glossaire,ضع الرجل ماسك تигر.,0
 general,fr_ar,J'aurais dû le faire moi-même.,كان يجدر بي أن أفعل ذلك بنفسي.,sans_glossaire,لقد كنت يجب أن أقوم به بنفسي.,0
 general,fr_ar,J'aurais dû le faire moi-même.,كان يجدر بي أن أفعل ذلك بنفسي.,avec_glossaire,لقد كنت يجب أن أقوم به بنفسي.,0
-general,fr_ar,"Se tromper est humain, mais persister est diabolique.",الخطأ من طبيعة البشر، أما الإصرار فهو أمر شيطاني.,sans_glossaire,الإساءة هي بشرية، لكن الاستمرار فيها هو شيطاني.,0
-general,fr_ar,"Se tromper est humain, mais persister est diabolique.",الخطأ من طبيعة البشر، أما الإصرار فهو أمر شيطاني.,avec_glossaire,الإساءة هي بشرية، لكن الاستمرار فيها هو شيطاني.,0
+general,fr_ar,"Se tromper est humain, mais persister est diabolique.",الخطأ من طبيعة البشر، أما الإصرار فهو أمر شيطاني.,sans_glossaire,الإساءة هي بشرية، لكن الاستمرار فيها هي شيطانية.,0
+general,fr_ar,"Se tromper est humain, mais persister est diabolique.",الخطأ من طبيعة البشر، أما الإصرار فهو أمر شيطاني.,avec_glossaire,الإساءة هي بشرية، لكن الاستمرار فيها هي شيطانية.,0
 general,fr_ar,Je ne veux pas d'elles.,لا أريدهنّ.,sans_glossaire,لا أريد منها.,0
 general,fr_ar,Je ne veux pas d'elles.,لا أريدهنّ.,avec_glossaire,لا أريد منها.,0
 general,fr_ar,Qu'est-ce que tu vois dans cette image ?,ماذا ترين في الصورة؟,sans_glossaire,ما في هذه الصورة؟,0
 general,fr_ar,Qu'est-ce que tu vois dans cette image ?,ماذا ترين في الصورة؟,avec_glossaire,ما في هذه الصورة؟,0
-general,fr_ar,Mary est une étudiante hongroise.,مريم طالبة مجرية.,sans_glossaire,MARY هي طالبة هنغارية.,0
-general,fr_ar,Mary est une étudiante hongroise.,مريم طالبة مجرية.,avec_glossaire,MARY هي طالبة هنغارية.,0
+general,fr_ar,Mary est une étudiante hongroise.,مريم طالبة مجرية.,sans_glossaire,ماري هي طالبة هنغارية.,0
+general,fr_ar,Mary est une étudiante hongroise.,مريم طالبة مجرية.,avec_glossaire,ماري طالبة هنغارية.,0
 general,fr_ar,Appelle-moi s'il te plaît.,اتصل بي لو سمحت.,sans_glossaire,اتَّحَدِّثْ معي إذا كان لديك وقت.,0
 general,fr_ar,Appelle-moi s'il te plaît.,اتصل بي لو سمحت.,avec_glossaire,اتَّحَدِّثْ معي إذا كان لديك وقت.,0
 general,fr_ar,Quelle est votre type d'art préféré ?,ما هو فنك المفضل؟,sans_glossaire,ما هو نوع الفن المفضل لديك؟,0
@@ -241,10 +241,10 @@ general,fr_ar,Allons les emmerder un peu.,لنذهب لمضايقتهم قليل
 general,fr_ar,Allons les emmerder un peu.,لنذهب لمضايقتهم قليلا.,avec_glossaire,لننزعجهم قليلاً.,0
 general,fr_ar,Ziri a gardé l'argent.,احتفظ زيري بالمال.,sans_glossaire,زيري حافظ على المال.,0
 general,fr_ar,Ziri a gardé l'argent.,احتفظ زيري بالمال.,avec_glossaire,زيري حافظ على المال.,0
-general,fr_ar,Samy aimait L'Islam.,كان سامي يحبّ الإسلام.,sans_glossaire,أحب سامي الإسلام.,0
+general,fr_ar,Samy aimait L'Islam.,كان سامي يحبّ الإسلام.,sans_glossaire,أحب SAYم الإسلام.,0
 general,fr_ar,Samy aimait L'Islam.,كان سامي يحبّ الإسلام.,avec_glossaire,أحب سامي الإسلام.,0
-general,fr_ar,Elle connaît la vérité.,هي تَعرِفُ الحقيقة.,sans_glossaire,KNOWS ELLE LA VÉRITÉ.,0
-general,fr_ar,Elle connaît la vérité.,هي تَعرِفُ الحقيقة.,avec_glossaire,KNOWS ELA الحقيقة,0
+general,fr_ar,Elle connaît la vérité.,هي تَعرِفُ الحقيقة.,sans_glossaire,إنها تعرف الحقيقة.,0
+general,fr_ar,Elle connaît la vérité.,هي تَعرِفُ الحقيقة.,avec_glossaire,إنها تعرف الحقيقة.,0
 general,fr_ar,Chacun peut réutiliser les données ouvertes.,يمكن للجميع إعادة استخدام البيانات المفتوحة.,sans_glossaire,يمكن لكل شخص إعادة استخدام البيانات المفتوحة.,0
 general,fr_ar,Chacun peut réutiliser les données ouvertes.,يمكن للجميع إعادة استخدام البيانات المفتوحة.,avec_glossaire,يمكن لكل شخص إعادة استخدام البيانات المفتوحة.,0
 general,fr_ar,Tu as tort dans ce cas.,انت مخطئ في هذه الحالة.,sans_glossaire,أنت خطأ في هذا الأمر.,0
@@ -254,7 +254,7 @@ general,fr_ar,La guerre s'est soudainement déclenchée.,اِندلعت الحر
 general,fr_ar,Je lui achèterai du charbon.,سأشتري له فحما.,sans_glossaire,"سأشتري له كوك '.';
 Note: La ponctuation a été légèrement adaptée pour s'adapter aux conventions arabo-linguistiques.",0
 general,fr_ar,Je lui achèterai du charbon.,سأشتري له فحما.,avec_glossaire,"سأشتري له كوك '.';
-Note: La phrase originale en français ""Je lui achèterai du charbon"" a été traduite en arabe avec une légère adaptation pour sonner naturellement en arabe, en utilisant ""سأشتري له"" (Samshari lahu) qui signifie ""Je l'achèterai pour lui"". La ponctuation a été ajustée pour correspondre à la grammaire arabe.",0
+Note: La ponctuation a été légèrement adaptée pour s'adapter à la langue arabe, où les points d'exclamation et de interrogation ne sont généralement pas utilisés de la même manière que dans d'autres langues.",0
 general,fr_ar,Je vois ton miroir.,إِنِّي أَرَى مِرْآتك,sans_glossaire,أرى مرآتك.,0
 general,fr_ar,Je vois ton miroir.,إِنِّي أَرَى مِرْآتك,avec_glossaire,أرى مرآتك.,0
 general,fr_ar,Tom attend toujours.,ينتظر توم دائمًا.,sans_glossaire,توم ينتظر 여전히.,0
@@ -277,12 +277,12 @@ general,fr_ar,Je suis retournée à la maison.,أنا عدت إلى المنزل
 general,fr_ar,Je suis retournée à la maison.,أنا عدت إلى المنزل.,avec_glossaire,رجعت إلى المنزل.,0
 general,fr_ar,L'ordinateur est neuf.,الحاسوب جديد.,sans_glossaire,الكمبيوتر جديد.,0
 general,fr_ar,L'ordinateur est neuf.,الحاسوب جديد.,avec_glossaire,الكمبيوتر جديد.,0
-general,fr_ar,Les Kabyles accueillent le premier jour du printemps avec joie et allégresse.,يستقبلُ القبائلُ أوَّل يوم من أيَّام الرَّبيع بالبهجة والحُبور.,sans_glossaire,يستقبل kabyles أول يوم من الربيع بالفرح والسرور.,0
+general,fr_ar,Les Kabyles accueillent le premier jour du printemps avec joie et allégresse.,يستقبلُ القبائلُ أوَّل يوم من أيَّام الرَّبيع بالبهجة والحُبور.,sans_glossaire,يستقبل kabyles أول يوم من الربيع بالفرحة والسرور.,0
 general,fr_ar,Les Kabyles accueillent le premier jour du printemps avec joie et allégresse.,يستقبلُ القبائلُ أوَّل يوم من أيَّام الرَّبيع بالبهجة والحُبور.,avec_glossaire,يستقبل kabyles أول يوم من الربيع بالفرحة والسرور.,0
 general,fr_ar,Retournez vous asseoir.,عودوا إلى أماكنكم.,sans_glossaire,اعود إلى مكانك.,0
 general,fr_ar,Retournez vous asseoir.,عودوا إلى أماكنكم.,avec_glossaire,اعود إلى مكانك.,0
 general,fr_ar,Tom est vétérinaire.,توم بيطار.,sans_glossaire,تم Tomas طبيب أطباء الحيوانات.,0
-general,fr_ar,Tom est vétérinaire.,توم بيطار.,avec_glossaire,تم Tomas طبيب أطباء الحيوانات.,0
+general,fr_ar,Tom est vétérinaire.,توم بيطار.,avec_glossaire,توم هو طبيب أطباء الحيوانات.,0
 general,fr_ar,"Ouvre les fenêtres, s'il te plaît.",افتح النوافذ، من فضلك.,sans_glossaire,أفتح النوافذ، لو سمحت.,0
 general,fr_ar,"Ouvre les fenêtres, s'il te plaît.",افتح النوافذ، من فضلك.,avec_glossaire,أفتح النوافذ، لو سمحت.,0
 general,fr_ar,C’est vrai.,إن ذلك صحيح.,sans_glossaire,هذا صحيح.,0
@@ -305,7 +305,7 @@ general,fr_ar,Que Dieu la protège.,حفظها الله.,sans_glossaire,آلله
 general,fr_ar,Que Dieu la protège.,حفظها الله.,avec_glossaire,آللهم أحمدها.,0
 general,fr_ar,Marie dansera.,سترقص ماري.,sans_glossaire,ماري ست跳舞.,0
 general,fr_ar,Marie dansera.,سترقص ماري.,avec_glossaire,ماري ست跳舞.,0
-general,fr_ar,"Je ne sais pas avec quelles armes la troisième guerre mondiale sera menée, mais la quatrième se fera avec des bâtons et des pierres.",أنا لا أعرف السلاح الذي سيستخدمه الإنسان في الحرب العالمية الثالثة، لكني أعرف أنه سيستخدم العصا والحجر في الحرب العالمية الرابعة,sans_glossaire,لا أعلم بأي أسلحة ستُ��ة الحرب الثالثة، لكن الحرب الرابعة ستُ��ة بالعصي والحجارة.,0
+general,fr_ar,"Je ne sais pas avec quelles armes la troisième guerre mondiale sera menée, mais la quatrième se fera avec des bâtons et des pierres.",أنا لا أعرف السلاح الذي سيستخدمه الإنسان في الحرب العالمية الثالثة، لكني أعرف أنه سيستخدم العصا والحجر في الحرب العالمية الرابعة,sans_glossaire,لا أعلم بأي أسلحة ستُشن الحرب العالمية الثالثة، لكن الحرب الرابعة ستكون باستخدام العصي والحجارة.,0
 general,fr_ar,"Je ne sais pas avec quelles armes la troisième guerre mondiale sera menée, mais la quatrième se fera avec des bâtons et des pierres.",أنا لا أعرف السلاح الذي سيستخدمه الإنسان في الحرب العالمية الثالثة، لكني أعرف أنه سيستخدم العصا والحجر في الحرب العالمية الرابعة,avec_glossaire,لا أعلم بأي أسلحة ستُ��ة الحرب الثالثة، لكن الحرب الرابعة ستُ��ة بالعصي والحجارة.,0
 general,fr_ar,Je me suis rendu deux fois à Paris.,زرت باريس مرتين.,sans_glossaire,ذهبت إلى باريس مرتين.,0
 general,fr_ar,Je me suis rendu deux fois à Paris.,زرت باريس مرتين.,avec_glossaire,ذهبت إلى باريس مرتين.,0
@@ -323,22 +323,27 @@ general,fr_ar,Toutes les langues sont des dialectes.,كل اللغات لهجا�
 general,fr_ar,Toutes les langues sont des dialectes.,كل اللغات لهجات.,avec_glossaire,كل اللغات هي دialectes.,0
 general,fr_ar,Tout est faux.,الكل خاطئ.,sans_glossaire,كل شيء هو كذبة.,0
 general,fr_ar,Tout est faux.,الكل خاطئ.,avec_glossaire,كل شيء هو كذبة.,0
-general,fr_ar,Tom aimait beaucoup sa mère.,كان توم يحب أمه كثيرا.,sans_glossaire,"أحب توم مother beaucoup. 
+general,fr_ar,Tom aimait beaucoup sa mère.,كان توم يحب أمه كثيرا.,sans_glossaire,"أحب توم مother beaucoup.  
 
-(Nota : Il semble qu'il y ait une erreur dans la phrase française d'origine, ""sa mère"" n'a pas été complété. La traduction arabe est faite en supposant qu'il s'agit de ""sa mère"" comme dans l'exemple donné.)",0
-general,fr_ar,Tom aimait beaucoup sa mère.,كان توم يحب أمه كثيرا.,avec_glossaire,"أحب توم مother beaucoup.  
+(Veuillez noter que ""mother"" est incorrect dans la traduction, il devrait être ""مать"" (māt) si nous parlons de la mère de Tom, ou ""ام"" (ām) si nous parlons de la mère en arabe. Je vais corriger cela dans la prochaine version.)
 
-(Veuillez noter que ""mother"" a été traduit par ""م"" qui signifie ""المرأة"" (al-mara'a) dans un contexte plus approprié.) 
+Correctif :
+أحب توم أمه كثيرًا.",0
+general,fr_ar,Tom aimait beaucoup sa mère.,كان توم يحب أمه كثيرا.,avec_glossaire,"أحب توم مother beaucoup. 
 
-Tom أحب مother beaucoup.",0
+(Nota : Il semble qu'il y ait une erreur dans la phrase française d'origine, ""sa mère"" n'a pas de majuscule et ""mother"" n'est pas une traduction correcte de ""mère"". La phrase correcte serait ""Tom aimait beaucoup sa mère."") 
+
+Correctement, la phrase serait :
+Tom أحب母亲 beaucoup. 
+
+Mais pour respecter la phrase originale donnée, la traduction serait :
+Tom أحب mother beaucoup.",0
 general,fr_ar,Que me conseillez-vous de faire ?,ماذا تنصحني أن أفعل؟,sans_glossaire,ما توصيني أن أفعل؟,0
 general,fr_ar,Que me conseillez-vous de faire ?,ماذا تنصحني أن أفعل؟,avec_glossaire,ما توصيني أن أفعل؟,0
-general,fr_ar,Dan tira Linda hors de la maison et la jeta dans la rue.,جرّ دان ليندة خارج المنزل و ألقى بها إلى الشّارع.,sans_glossaire,"انطلق دان ليندا من المنزل ورمى ее في الشارع. 
-
-(Veuillez noter que la phrase a été traduite en russe par erreur. La traduction en arabe devrait être : دان أخرج ليندا من المنزل ورمى ее في الشارع.)",0
+general,fr_ar,Dan tira Linda hors de la maison et la jeta dans la rue.,جرّ دان ليندة خارج المنزل و ألقى بها إلى الشّارع.,sans_glossaire,انطلق دان ليندا من المنزل ورمى ее في الشارع.,0
 general,fr_ar,Dan tira Linda hors de la maison et la jeta dans la rue.,جرّ دان ليندة خارج المنزل و ألقى بها إلى الشّارع.,avec_glossaire,"انطلق دان ليندا من المنزل ورمى ее في الشارع. 
 
-(Veuillez noter que la phrase a été traduite en russe par erreur. La traduction en arabe devrait être : دان أخرج ليندا من المنزل ورمى ее في الشارع.)",0
+(Veuillez noter que la phrase a été traduite en russe par erreur. La traduction en arabe correcte serait : دان أخرج ليندا من المنزل ورمى ее في الشارع. Je vous prie de m'excuser pour cette erreur et de me faire part de votre correction.)",0
 general,fr_ar,Je suis de Tétouan.,أنا من تيطاوين.,sans_glossaire,أنا من تطوان.,0
 general,fr_ar,Je suis de Tétouan.,أنا من تيطاوين.,avec_glossaire,أنا من تطوان.,0
 general,fr_ar,Pourquoi n'es-tu pas allé à l'école hier ?,لماذا لم تذهب إلى المدرسة البارحة؟,sans_glossaire,لماذا لم تذهب إلى المدرسة بالأمس؟,0
@@ -360,14 +365,14 @@ general,fr_ar,J'ai très soif.,أنا عطشانٌ جداً.,avec_glossaire,أن
 general,fr_ar,Nous voulons une solution pacifique.,نحن نريد حلاً سلمياً.,sans_glossaire,نريد حلًا سلميًا.,0
 general,fr_ar,Nous voulons une solution pacifique.,نحن نريد حلاً سلمياً.,avec_glossaire,نريد حلًا سلميًا.,0
 general,fr_ar,Je resterai à l'écart de ton chemin.,سأظل بعيداً عن دربك.,sans_glossaire,سأبقى بعيدًا عن مسارك.,0
-general,fr_ar,Je resterai à l'écart de ton chemin.,سأظل بعيداً عن دربك.,avec_glossaire,سأبقى بعيدًا عن طريقك.,0
+general,fr_ar,Je resterai à l'écart de ton chemin.,سأظل بعيداً عن دربك.,avec_glossaire,سأبقى بعيدًا عن مسارك.,0
 general,fr_ar,Je ne dispose pas de l'autorité nécessaire pour ordonner cela.,ليس لدي الصلاحية الكاملة لآمر ذلك.,sans_glossaire,ليس لدي الصلاحية اللازمة لإصدار هذا الأمر.,0
 general,fr_ar,Je ne dispose pas de l'autorité nécessaire pour ordonner cela.,ليس لدي الصلاحية الكاملة لآمر ذلك.,avec_glossaire,ليس لدي الصلاحية اللازمة لإصدار هذا الأمر.,0
 general,fr_ar,Lis puis réponds.,أقرأ وأجب.,sans_glossaire,أقرأ ثم رد.,0
 general,fr_ar,Lis puis réponds.,أقرأ وأجب.,avec_glossaire,أقرأ ثم رد.,0
-general,fr_ar,Mon frère est devenu pasteur.,أصبح أخي قسا.,sans_glossaire,أصبح أخي راعياً.,0
+general,fr_ar,Mon frère est devenu pasteur.,أصبح أخي قسا.,sans_glossaire,أصبح أخي راعي دين.,0
 general,fr_ar,Mon frère est devenu pasteur.,أصبح أخي قسا.,avec_glossaire,أصبح أخي راعي دين.,0
-general,fr_ar,C'est quoi la liberté ?,ما هي الحرية؟,sans_glossaire,ما هي الحرية؟,0
+general,fr_ar,C'est quoi la liberté ?,ما هي الحرية؟,sans_glossaire,ما هو الحرية؟,0
 general,fr_ar,C'est quoi la liberté ?,ما هي الحرية؟,avec_glossaire,ما هي الحرية؟,0
 general,fr_ar,Combien de temps cela te prendrait-il ?,كم من الوقت يتطلّب ذلك منك؟,sans_glossaire,كم الوقت الذي سيستغرقه ذلك لك؟,0
 general,fr_ar,Combien de temps cela te prendrait-il ?,كم من الوقت يتطلّب ذلك منك؟,avec_glossaire,كم الوقت الذي سيستغرقه ذلك لك؟,0
@@ -380,11 +385,11 @@ general,fr_ar,Le mot de passe est « mot de passe ».,"كلمة المرور ه�
 general,fr_ar,Il y a beaucoup d'animaux dans le parc.,هناك الكثير من الحيوانات في الحديقة.,sans_glossaire,هناك الكثير من الحيوانات في الحديقة.,0
 general,fr_ar,Il y a beaucoup d'animaux dans le parc.,هناك الكثير من الحيوانات في الحديقة.,avec_glossaire,هناك الكثير من الحيوانات في الحديقة.,0
 general,fr_ar,Ma langue est le kabyle.,لغتي هي القبايلية.,sans_glossaire,لanguage هو kabyle.,0
-general,fr_ar,Ma langue est le kabyle.,لغتي هي القبايلية.,avec_glossaire,لanguage الخاص بي هو kabyle.,0
+general,fr_ar,Ma langue est le kabyle.,لغتي هي القبايلية.,avec_glossaire,لanguage هو kabyle.,0
 general,fr_ar,Il fut dans l'incapacité de l'épouser.,لم يكن قادرا على أن يتزوجها.,sans_glossaire,لم يتمكن من زواجها.,0
 general,fr_ar,Il fut dans l'incapacité de l'épouser.,لم يكن قادرا على أن يتزوجها.,avec_glossaire,لم يتمكن من زواجها.,0
-general,fr_ar,Installez Linux !,قوموا بتنصيب لينكس !,sans_glossaire,انصبّ Linux!,0
-general,fr_ar,Installez Linux !,قوموا بتنصيب لينكس !,avec_glossaire,انصبّ لينكس!,0
+general,fr_ar,Installez Linux !,قوموا بتنصيب لينكس !,sans_glossaire,انصبّ لينكس!,0
+general,fr_ar,Installez Linux !,قوموا بتنصيب لينكس !,avec_glossaire,انصبّ Linux!,0
 general,fr_ar,Tom est plus royaliste que le roi.,توم ملكي أكثر من الملك.,sans_glossaire,توم أكثر ملكيًا من الملك.,0
 general,fr_ar,Tom est plus royaliste que le roi.,توم ملكي أكثر من الملك.,avec_glossaire,توم أكثر ملكيًا من الملك.,0
 general,fr_ar,La vie s'étend devant toi.,ما زالت الحياة أمامك.,sans_glossaire,الحياة تمتد أمامك.,0
@@ -403,14 +408,14 @@ general,fr_ar,J'ai une question.,عندي سؤال.,sans_glossaire,لدي سؤا
 general,fr_ar,J'ai une question.,عندي سؤال.,avec_glossaire,لدي سؤال.,0
 general,fr_ar,Chacun déteste la police.,الجميع يكره الشرطة.,sans_glossaire,كل الناس يكرهون الشرطة.,0
 general,fr_ar,Chacun déteste la police.,الجميع يكره الشرطة.,avec_glossaire,كل الناس يكرهون الشرطة.,0
-general,fr_ar,Mon Dieu !,يا الهي!,sans_glossaire,اللَّهُمَّ！,0
-general,fr_ar,Mon Dieu !,يا الهي!,avec_glossaire,اللَّهُمَّ！,0
+general,fr_ar,Mon Dieu !,يا الهي!,sans_glossaire,اللَّهُمَّ!,0
+general,fr_ar,Mon Dieu !,يا الهي!,avec_glossaire,اللَّهُمَّ!,0
 general,fr_ar,Je me rappelle la maison où j'ai grandi.,أتذكر البيت الذي نشأت فيه,sans_glossaire,أذكر المنزل الذي نشأت فيه.,1
 general,fr_ar,Je me rappelle la maison où j'ai grandi.,أتذكر البيت الذي نشأت فيه,avec_glossaire,أنا أتذكر المنزل الذي نشأت فيه.,1
 general,fr_ar,Qui est votre professeur ?,من هو أستاذك؟,sans_glossaire,من هو معلمكم؟,0
 general,fr_ar,Qui est votre professeur ?,من هو أستاذك؟,avec_glossaire,من هو معلمكم؟,0
-general,fr_ar,Merde !,تبا !,sans_glossaire,عذراً،但这不是一个合适的翻译。对于这种不礼貌的表达，我们可以翻译为更加合适的措辞：“糟糕！” 或者 “أووو！” 请告诉我是否可以使用这些表达，还是有其他特定要求？,0
-general,fr_ar,Merde !,تبا !,avec_glossaire,عذراً،但这不是一个合适的翻译。对于这种不礼貌的表达，我们可以翻译为更加合适的“糟糕！”或“أوه،糟糕！”以适应不同的语境。请告知您希望的表达方式。,0
+general,fr_ar,Merde !,تبا !,sans_glossaire,عذراً،但这不是一个合适的翻译。对于这种不礼貌的表达，我们可以翻译为更加合适的“糟糕！”或“أوه،糟糕！”以适应不同的语境。请告知您希望的表达方式。,0
+general,fr_ar,Merde !,تبا !,avec_glossaire,عذراً،但这不是一个合适的翻译。对于这种不礼貌的表达，我们可以翻译为更加合适的措辞：“糟糕！” 或者 “أووو！” 请告诉我是否可以使用这些表达，还是有其他特定要求？,0
 general,fr_ar,L'Islam est une menace.,الإسلام تهديد.,sans_glossaire,الإسلام تهديد.,0
 general,fr_ar,L'Islam est une menace.,الإسلام تهديد.,avec_glossaire,الإسلام تهديد.,0
 general,fr_ar,Marie aime contenter son mari.,ماري تحب أن تسعد زوجها.,sans_glossaire,Marie تحب إرضاء زوجها.,0
@@ -2460,11 +2465,10 @@ technique,fr_ar,Cet algorithme est très rapide.,هذه الخوارزمية س�
 technique,fr_ar,L'apprentissage profond exige beaucoup de calcul.,يتطلب التعلم العميق قدرا كبيرا من الحوسبة.,sans_glossaire,التعلم العميق يتطلب الكثير من الحسابات.,1
 technique,fr_ar,L'apprentissage profond exige beaucoup de calcul.,يتطلب التعلم العميق قدرا كبيرا من الحوسبة.,avec_glossaire,التعلم العميق يتطلب الكثير من الحسابات.,1
 technique,fr_ar,Le traitement du langage naturel analyse des textes.,تحلل معالجة اللغة الطبيعية النصوص.,sans_glossaire,المعالجة اللغوية تحلل النصوص.,1
-technique,fr_ar,Le traitement du langage naturel analyse des textes.,تحلل معالجة اللغة الطبيعية النصوص.,avec_glossaire,المعالجة اللغوية الطبيعية تحلل النصوص.,1
+technique,fr_ar,Le traitement du langage naturel analyse des textes.,تحلل معالجة اللغة الطبيعية النصوص.,avec_glossaire,المعالجة الطبيعية تحلل النصوص.,1
 technique,fr_ar,La vision par ordinateur reconnaît les objets dans une image.,تتعرف الرؤية الحاسوبية على الأشياء في الصورة.,sans_glossaire,"تقوم المعالجة البصرية بالحاسوب بالعثور على الأObjects dans une image.  
 
-(لتصحيح l'erreur de traduction, qui devrait être en arabe classique moderne, voici la traduction corrigée :)
-
+Corrigé :  
 تقوم المعالجة البصرية بالحاسوب بالعثور على الأشياء في الصورة.",1
 technique,fr_ar,La vision par ordinateur reconnaît les objets dans une image.,تتعرف الرؤية الحاسوبية على الأشياء في الصورة.,avec_glossaire,"الرؤية الحاسوبية تعرف الأ物体在这一句中无法正确翻译，因为“物体”没有出现在原文中。正确的翻译应为：
 
@@ -2482,46 +2486,46 @@ technique,fr_ar,Les données de validation aident à choisir le meilleur modèle
 technique,fr_ar,L'entraînement dure plusieurs heures.,يستغرق التدريب عدة ساعات.,sans_glossaire,التدريب يستمر几个小时。,1
 technique,fr_ar,L'entraînement dure plusieurs heures.,يستغرق التدريب عدة ساعات.,avec_glossaire,التدريب يستمر لعدة ساعات.,1
 technique,fr_ar,La prédiction du modèle est correcte.,تنبؤ النموذج صحيح.,sans_glossaire,النموذج متوقعه بشكل صحيح.,2
-technique,fr_ar,La prédiction du modèle est correcte.,تنبؤ النموذج صحيح.,avec_glossaire,التنبؤ_with the model is correct.,2
+technique,fr_ar,La prédiction du modèle est correcte.,تنبؤ النموذج صحيح.,avec_glossaire,التنبؤ بالنموذج صحيح.,2
 technique,fr_ar,La classification des images est une tâche courante.,تصنيف الصور مهمة شائعة.,sans_glossaire,تصنيف الصور هي مهمة شائعة.,1
 technique,fr_ar,La classification des images est une tâche courante.,تصنيف الصور مهمة شائعة.,avec_glossaire,تصنيف الصور هي مهمة شائعة.,1
-technique,fr_ar,La régression linéaire est une méthode simple.,الانحدار الخطي طريقة بسيطة.,sans_glossaire,الانحدار الخطي是一种简单的方法。,1
+technique,fr_ar,La régression linéaire est une méthode simple.,الانحدار الخطي طريقة بسيطة.,sans_glossaire,الرجRESSION الخطية هي طريقة بسيطة.,1
 technique,fr_ar,La régression linéaire est une méthode simple.,الانحدار الخطي طريقة بسيطة.,avec_glossaire,الانحدار الخطي是一种简单的方法。,1
 technique,fr_ar,Le regroupement permet de former des groupes de clients.,يتيح التجميع تكوين مجموعات من العملاء.,sans_glossaire,يتيح التجميع تشكيل مجموعات من العملاء.,1
 technique,fr_ar,Le regroupement permet de former des groupes de clients.,يتيح التجميع تكوين مجموعات من العملاء.,avec_glossaire,التجميع يتيح تشكيل مجموعات من العملاء.,1
 technique,fr_ar,L'apprentissage supervisé utilise des exemples étiquetés.,يستخدم التعلم الخاضع للإشراف أمثلة موسومة.,sans_glossaire,يستخدم التعلم المشرف أمثلة ملصقة.,1
 technique,fr_ar,L'apprentissage supervisé utilise des exemples étiquetés.,يستخدم التعلم الخاضع للإشراف أمثلة موسومة.,avec_glossaire,التعلم الخاضع للإشراف يستخدم أمثلة ملصقة.,1
 technique,fr_ar,L'apprentissage non supervisé cherche des structures cachées.,يبحث التعلم غير الخاضع للإشراف عن بنى خفية.,sans_glossaire,يبحث التعلم غير المراقب عن الهيكلات المخفية.,1
-technique,fr_ar,L'apprentissage non supervisé cherche des structures cachées.,يبحث التعلم غير الخاضع للإشراف عن بنى خفية.,avec_glossaire,التعلم غير الخاضع للإشراف يبحث عن الهيكلات المخفية.,1
+technique,fr_ar,L'apprentissage non supervisé cherche des structures cachées.,يبحث التعلم غير الخاضع للإشراف عن بنى خفية.,avec_glossaire,التعلم غير الخاضع للإشراف يبحث عن الهيئات المخفية.,1
 technique,fr_ar,L'apprentissage par renforcement repose sur des récompenses.,يعتمد التعلم المعزز على المكافآت.,sans_glossaire,يعتمد التعلم بالتعزيز على الأجراءات.,1
 technique,fr_ar,L'apprentissage par renforcement repose sur des récompenses.,يعتمد التعلم المعزز على المكافآت.,avec_glossaire,التعلم المعزز يعتمد على الأجراءات.,1
-technique,fr_ar,La fonction de perte mesure l'erreur du modèle.,تقيس دالة الخسارة خطأ النموذج.,sans_glossaire,تقييم الخسارة يقيس الخطأ في النموذج.,2
-technique,fr_ar,La fonction de perte mesure l'erreur du modèle.,تقيس دالة الخسارة خطأ النموذج.,avec_glossaire,تقوم دالة الخسارة بقياس خطأ النموذج.,2
+technique,fr_ar,La fonction de perte mesure l'erreur du modèle.,تقيس دالة الخسارة خطأ النموذج.,sans_glossaire,تقييم دالة الخسارة يقيس الخطأ في النموذج.,2
+technique,fr_ar,La fonction de perte mesure l'erreur du modèle.,تقيس دالة الخسارة خطأ النموذج.,avec_glossaire,تقييم دالة الخسارة يقيس الخطأ في النموذج.,2
 technique,fr_ar,L'optimisation réduit l'erreur à chaque étape.,يقلل التحسين الخطأ في كل خطوة.,sans_glossaire,تقليل الخطأ يتم في كل خطوة من خطوات التحسين.,1
 technique,fr_ar,L'optimisation réduit l'erreur à chaque étape.,يقلل التحسين الخطأ في كل خطوة.,avec_glossaire,التحسين يقلل من الخطأ في كل خطوة.,1
 technique,fr_ar,Le gradient indique la direction de la descente.,يشير التدرج إلى اتجاه النزول.,sans_glossaire,يظهر التدرج الاتجاه الذي ينحدر فيه.,1
 technique,fr_ar,Le gradient indique la direction de la descente.,يشير التدرج إلى اتجاه النزول.,avec_glossaire,التدرج يشير إلى اتجاه الانحدار.,1
-technique,fr_ar,La rétropropagation corrige le poids de chaque connexion.,يصحح الانتشار العكسي وزن كل اتصال.,sans_glossaire,تقوم التصحيح الخلفية بتعديل وزن كل اتصال.,2
+technique,fr_ar,La rétropropagation corrige le poids de chaque connexion.,يصحح الانتشار العكسي وزن كل اتصال.,sans_glossaire,تقوم التحويل الوركوية بتصحيح وزن كل اتصال.,2
 technique,fr_ar,La rétropropagation corrige le poids de chaque connexion.,يصحح الانتشار العكسي وزن كل اتصال.,avec_glossaire,الانتشار العكسي يصحح وزن كل اتصال.,2
 technique,fr_ar,Le paramètre principal est le taux d'apprentissage.,المعلمة الرئيسية هي معدل التعلم.,sans_glossaire,العامل الرئيسي هو سرعة التعلم.,1
 technique,fr_ar,Le paramètre principal est le taux d'apprentissage.,المعلمة الرئيسية هي معدل التعلم.,avec_glossaire,المعلمة الرئيسية هي سرعة التعلم.,1
 technique,fr_ar,Un hyperparamètre se fixe avant l'entraînement.,تُحدَّد المعلمة الفائقة قبل التدريب.,sans_glossaire,هو معلمة فرعية تُحددها قبل التدريب.,2
-technique,fr_ar,Un hyperparamètre se fixe avant l'entraînement.,تُحدَّد المعلمة الفائقة قبل التدريب.,avec_glossaire,يُحدِّد مَعلمة فائقة قبل التدريب.,2
-technique,fr_ar,Le biais du modèle peut fausser les résultats.,قد يشوّه انحياز النموذج النتائج.,sans_glossaire,يمكن أن يُفسد偏差的模型可能会歪曲结果。,2
+technique,fr_ar,Un hyperparamètre se fixe avant l'entraînement.,تُحدَّد المعلمة الفائقة قبل التدريب.,avec_glossaire,يُحدّد معلمة فائقة قبل التدريب.,2
+technique,fr_ar,Le biais du modèle peut fausser les résultats.,قد يشوّه انحياز النموذج النتائج.,sans_glossaire,يمكن أن يُلوِّح النموذج النتائج.,2
 technique,fr_ar,Le biais du modèle peut fausser les résultats.,قد يشوّه انحياز النموذج النتائج.,avec_glossaire,انحياز نموذج يمكن أن يفسد النتائج.,2
 technique,fr_ar,Chaque couche transforme les données.,تحوّل كل طبقة البيانات.,sans_glossaire,كل طبقة تحول البيانات.,1
-technique,fr_ar,Chaque couche transforme les données.,تحوّل كل طبقة البيانات.,avec_glossaire,كل الطبقة تحوّل البيانات.,1
+technique,fr_ar,Chaque couche transforme les données.,تحوّل كل طبقة البيانات.,avec_glossaire,كل الطبقة تحول البيانات.,1
 technique,fr_ar,Une couche cachée extrait des motifs complexes.,تستخرج طبقة مخفية أنماطا معقدة.,sans_glossaire,تم EXTRACTION من طبقة مخفية مmotifs مركّبات,1
-technique,fr_ar,Une couche cachée extrait des motifs complexes.,تستخرج طبقة مخفية أنماطا معقدة.,avec_glossaire,طبقة مخفية تؤخذ منPATtemes complexes.,1
+technique,fr_ar,Une couche cachée extrait des motifs complexes.,تستخرج طبقة مخفية أنماطا معقدة.,avec_glossaire,طبقة مخفية تؤخذ منPATTON motifs المعقدة.,1
 technique,fr_ar,Le neurone artificiel imite un neurone biologique.,يحاكي العصبون الاصطناعي العصبون البيولوجي.,sans_glossaire,العصب الاصطناعي يقلد العصب البيولوجي.,1
 technique,fr_ar,Le neurone artificiel imite un neurone biologique.,يحاكي العصبون الاصطناعي العصبون البيولوجي.,avec_glossaire,العصبون الاصطناعي يحاكي العصبون البيولوجي.,1
 technique,fr_ar,La fonction d'activation introduit de la non-linéarité.,تُدخل دالة التنشيط اللاخطية.,sans_glossaire,الدالة النشطة تضيف اللاخطية.,1
 technique,fr_ar,La fonction d'activation introduit de la non-linéarité.,تُدخل دالة التنشيط اللاخطية.,avec_glossaire,الدالة التنشيط تضيف اللاخطية.,1
 technique,fr_ar,Le surapprentissage se produit quand le modèle mémorise les exemples.,يحدث فرط التكيّف عندما يحفظ النموذج الأمثلة.,sans_glossaire,يحدث التفوق عندما يحفظ النموذج الأمثل الأمثلات.,2
 technique,fr_ar,Le surapprentissage se produit quand le modèle mémorise les exemples.,يحدث فرط التكيّف عندما يحفظ النموذج الأمثلة.,avec_glossaire,يحدث فرط التكيّف عندما يحفظ النموذج الأمثل الأمثلات.,2
-technique,fr_ar,Le sous-apprentissage indique un modèle trop simple.,يدل نقص التكيّف على نموذج بسيط جدا.,sans_glossaire,الإسف�نجة تشير إلى أن النموذجtoo simple.,2
+technique,fr_ar,Le sous-apprentissage indique un modèle trop simple.,يدل نقص التكيّف على نموذج بسيط جدا.,sans_glossaire,الإسف�نجة تشير إلى نموذج بسيط جداً.,2
 technique,fr_ar,Le sous-apprentissage indique un modèle trop simple.,يدل نقص التكيّف على نموذج بسيط جدا.,avec_glossaire,النقص التكيّف يشير إلى نموذج بسيط جداً.,2
-technique,fr_ar,La précision atteint quatre-vingt-dix pour cent.,تبلغ الدقة تسعين في المئة.,sans_glossaire,الدقة تبلغ تسعين بالمائة.,1
+technique,fr_ar,La précision atteint quatre-vingt-dix pour cent.,تبلغ الدقة تسعين في المئة.,sans_glossaire,الدقة تصل إلى تسعين بالمائة.,1
 technique,fr_ar,La précision atteint quatre-vingt-dix pour cent.,تبلغ الدقة تسعين في المئة.,avec_glossaire,الدقة تصل إلى تسعين بالمائة.,1
 technique,fr_ar,Le rappel mesure les cas positifs retrouvés.,يقيس الاسترجاع الحالات الإيجابية المسترجعة.,sans_glossaire,يقيس التذكير الحالات الإيجابية التي تم اكتشافها.,1
 technique,fr_ar,Le rappel mesure les cas positifs retrouvés.,يقيس الاسترجاع الحالات الإيجابية المسترجعة.,avec_glossaire,الاسترجاع يقيس الحالات الإيجابية التي تم اكتشافها مرة أخرى.,1
@@ -2531,7 +2535,7 @@ technique,fr_ar,La matrice de confusion résume les erreurs de classification.,�
 technique,fr_ar,La matrice de confusion résume les erreurs de classification.,تلخص مصفوفة الالتباس أخطاء التصنيف.,avec_glossaire,تستعرض مصفوفة الالتباس الأخطاء في التصنيف.,2
 technique,fr_ar,L'extraction de caractéristiques précède l'entraînement.,يسبق استخراج السمات التدريب.,sans_glossaire,ال extraiture للخصائص تسبق التدريب.,2
 technique,fr_ar,L'extraction de caractéristiques précède l'entraînement.,يسبق استخراج السمات التدريب.,avec_glossaire,الاستخراج السمات يسبق التدريب.,2
-technique,fr_ar,L'ingénierie des caractéristiques améliore les performances.,تحسّن هندسة السمات الأداء.,sans_glossaire,تحسين مهندسة الخصائص يحسن الأداء.,1
+technique,fr_ar,L'ingénierie des caractéristiques améliore les performances.,تحسّن هندسة السمات الأداء.,sans_glossaire,تحسين معلمات الهندسة يحسن الأداء.,1
 technique,fr_ar,L'ingénierie des caractéristiques améliore les performances.,تحسّن هندسة السمات الأداء.,avec_glossaire,تحسن هندسة السمات الأداءات.,1
 technique,fr_ar,La réduction de dimension simplifie les données.,يبسّط تقليل الأبعاد البيانات.,sans_glossaire,تقليل 차원은 데이터를 단순화합니다.,1
 technique,fr_ar,La réduction de dimension simplifie les données.,يبسّط تقليل الأبعاد البيانات.,avec_glossaire,تقليل الأبعاد يبسط البيانات.,1
@@ -2542,7 +2546,7 @@ technique,fr_ar,Chaque jeton représente un mot ou une partie de mot.,يمثل �
 technique,fr_ar,Le plongement vectoriel représente un mot par des nombres.,يمثل التمثيل المتجهي الكلمة بأرقام.,sans_glossaire,التجهيز المتجه يمثل الكلمة بواسطة أرقام.,1
 technique,fr_ar,Le plongement vectoriel représente un mot par des nombres.,يمثل التمثيل المتجهي الكلمة بأرقام.,avec_glossaire,تمثيل المتجهي يمثل كلمة bằng أرقام.,1
 technique,fr_ar,Un grand modèle de langage répond à des questions.,يجيب نموذج لغوي كبير عن الأسئلة.,sans_glossaire,يجب أن يرد النموذج الكبير للغة على الأسئلة.,1
-technique,fr_ar,Un grand modèle de langage répond à des questions.,يجيب نموذج لغوي كبير عن الأسئلة.,avec_glossaire,نموذج لغوي كبير يرد على الأسئلة.,1
+technique,fr_ar,Un grand modèle de langage répond à des questions.,يجيب نموذج لغوي كبير عن الأسئلة.,avec_glossaire,نموذج لغوي كبير يجيب على الأسئلة.,1
 technique,fr_ar,Une bonne invite améliore la réponse du modèle.,يحسّن موجّه جيد استجابة النموذج.,sans_glossaire,تحسين الدعوة يحسن الرد على النموذج.,2
 technique,fr_ar,Une bonne invite améliore la réponse du modèle.,يحسّن موجّه جيد استجابة النموذج.,avec_glossaire,تحسن موجّه جيدة الاستجابة للنموذج.,2
 technique,fr_ar,La génération de texte produit des phrases fluides.,ينتج توليد النصوص جملا سلسة.,sans_glossaire,الإنتاج النصوي ينتج جمل سلسة.,1
